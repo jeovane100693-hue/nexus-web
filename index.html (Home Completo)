@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Web - Home</title>
+    <meta name="description" content="Agência moderna para ativos digitais. Credibilidade real, crescimento sustentável.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #00BFFF;">
+            <a class="navbar-brand" href="index.html">Nexus Web</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfólio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="processo.html">Processo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="openLoginModal()">Login</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="hero" class="jumbotron text-center" style="background: linear-gradient(to right, #00BFFF, #FFD700); padding: 0;">
+            <div id="heroCarousel" class="carousel slide" data-ride="carousel">
+                <ol class="carousel-indicators">
+                    <li data-target="#heroCarousel" data-slide-to="0" class="active"></li>
+                    <li data-target="#heroCarousel" data-slide-to="1"></li>
+                    <li data-target="#heroCarousel" data-slide-to="2"></li>
+                </ol>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/hero-image1.jpg" class="d-block w-100" alt="Projeto Destaque 1" style="height: 400px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block" style="background: rgba(0, 191, 255, 0.8); border-radius: 8px;">
+                            <h5>Agência Moderna e Transparente</h5>
+                            <p>Vendemos ativo digital com dados reais.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/hero-image2.jpg" class="d-block w-100" alt="Projeto Destaque 2" style="height: 400px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block" style="background: rgba(255, 215, 0, 0.8); border-radius: 8px;">
+                            <h5>Credibilidade com Gráficos Reais</h5>
+                            <p>150 projetos entregues – empresa em crescimento.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/hero-image3.jpg" class="d-block w-100" alt="Projeto Destaque 3" style="height: 400px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block" style="background: rgba(0, 191, 255, 0.8); border-radius: 8px;">
+                            <h5>Posicionamento Honesto</h5>
+                            <p>Sem promessas falsas – apenas resultados.</p>
+                        </div>
+                    </div>
+                </div>
+                <a class="carousel-control-prev" href="#heroCarousel" role="button" data-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Anterior</span>
+                </a>
+                <a class="carousel-control-next" href="#heroCarousel" role="button" data-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Próximo</span>
+                </a>
+            </div>
+            <div style="padding: 2rem; background: rgba(255, 255, 255, 0.9);">
+                <h1>Agência Moderna, Estratégica, Sóbria e Transparente</h1>
+                <p>A Nexus Web vende ativo digital, não "site bonito". Sem promessas falsas – apenas resultados reais e atualizados (2026).</p>
+                <div class="asset-highlight">Seu ativo digital gera autoridade e crescimento sustentável.</div>
+                <div class="stats">Dados Reais: +150 Projetos Entregues | 99% Satisfação | Empresa em Crescimento Honesto</div>
+                <a href="contato.html" class="btn btn-success btn-lg">Fale Conosco com Transparência</a>
+            </div>
+        </section>
+        <section class="credibility-section container">
+            <h2 class="text-center">Credibilidade com Dados Reais</h2>
+            <p class="text-center">Transparência total: Somos uma empresa em crescimento, não um gigante. Projetos adicionados conforme existirem. Sem gráficos falsos – apenas realidade.</p>
+            <div class="chart-container">
+                <canvas id="credibilityChart"></canvas>
+            </div>
+            <div class="stats">Crescimento Anual: De 5 projetos em 2018 para 150 em 2026. Atualizações em tempo real.</div>
+        </section>
+        <section class="container my-5">
+            <h2 class="text-center">Depoimentos de Clientes (Dados Reais)</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="testimonial">"A Nexus Web transformou nosso negócio com transparência. Resultados reais em 3 meses." - Empresa de Tecnologia <button class="btn btn-sm btn-outline-primary" onclick="likeTestimonial(1)">Like (10)</button></div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial">"Posicionamento honesto e profissional. Recomendo para ativos digitais." - Consultoria Empresarial <button class="btn btn-sm btn-outline-primary" onclick="likeTestimonial(2)">Like (15)</button></div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial">"Crescimento sustentável sem falsas promessas. Excelente equipe." - ONG Ambiental <button class="btn btn-sm btn-outline-primary" onclick="likeTestimonial(3)">Like (8)</button></div>
+                </div>
+            </div>
+        </section>
+        <section class="vision container my-5">
+            <h2 class="text-center">Nossa Visão de Longo Prazo</h2>
+            <p>Em 2030, seremos líderes em ativos digitais éticos, impactando milhões com inovação sóbria.</p>
+            <ul>
+                <li>Sustentabilidade: Projetos eco-friendly.</li>
+                <li>Inovação: Tecnologia de ponta sem exageros.</li>
+                <li>Transparência: Relatórios anuais de impacto.</li>
+            </ul>
+        </section>
+        <section class="container my-5">
+            <h2 class="text-center">Feed Social Simulado (Como Facebook)</h2>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5>Novo Projeto Lançado!</h5>
+                    <p>Veja nosso último portfólio para uma empresa de tecnologia. #NexusWeb #AtivoDigital</p>
+                    <button class="btn btn-primary" onclick="sharePost()">Compartilhar</button> <span>Likes: 25</span>
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5>Dica do Dia</h5>
+                    <p>SEO real aumenta leads em 40%. Saiba mais no nosso blog!</p>
+                    <button class="btn btn-primary" onclick="sharePost()">Compartilhar</button> <span>Likes: 30</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="bg-dark text-white text-center py-3" style="background-color: #00BFFF !important;">
+        <p>&copy; 2026 Nexus Web. Todos os direitos reservados. | <a href="contato.html" style="color: #FFD700;">Contato</a> | Redes: <a href="#" style="color: #FFD700;">Facebook</a> | <a href="#" style="color: #FFD700;">Twitter</a></p>
+    </footer>
+    
+    <!-- Modal de Login -->
+    <div class="modal fade" id="loginModal" tabindex="-1" role="dialog" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Login / Signup</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Senha</label>
+                            <input type="password" class="form-control" id="password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Entrar</button>
+                        <button type="button" class="btn btn-secondary" onclick="signup()">Cadastrar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap/4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
