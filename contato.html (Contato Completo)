@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Web - Contato</title>
+    <meta name="description" content="Entre em contato com a Nexus Web. Formulário avançado, mapa interativo e horário de atendimento. Conversão profissional.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #00BFFF;">
+            <a class="navbar-brand" href="index.html">Nexus Web</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfólio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="processo.html">Processo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="container my-5">
+        <h1 class="text-center">Contato Transparente</h1>
+        <p class="text-center">Conversão limpa e profissional: Empresa em crescimento honesto. Dados reais: Respondemos em 24h para 90% das mensagens. Formulário avançado com validação.</p>
+        <div class="credibility-section">
+            <h3>Transparência no Atendimento</h3>
+            <div class="stats">Dados Reais: 150 leads convertidos | Sem pressão – apenas diálogo honesto. Horário: Seg-Sex, 9h-18h.</div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <h2>Envie sua Mensagem</h2>
+                <form id="contactForm" action="https://formspree.io/your-email" method="POST">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" class="form-control" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" class="form-control" id="telefone" name="telefone">
+                    </div>
+                    <div class="form-group">
+                        <label for="empresa">Empresa</label>
+                        <input type="text" class="form-control" id="empresa" name="empresa">
+                    </div>
+                    <div class="form-group">
+                        <label for="assunto">Assunto *</label>
+                        <select class="form-control" id="assunto" name="assunto" required>
+                            <option value="">Selecione...</option>
+                            <option value="orcamento">Orçamento</option>
+                            <option value="suporte">Suporte</option>
+                            <option value="parceria">Parceria</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem *</label>
+                        <textarea class="form-control" id="mensagem" name="mensagem" rows="5" required></textarea>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" id="newsletter" name="newsletter">
+                        <label class="form-check-label" for="newsletter">Inscrever na newsletter</label>
+                    </div>
+                    <button type="submit" class="btn btn-success btn-lg">Enviar Mensagem</button>
+                </form>
+            </div>
+            <div class="col-md-6">
+                <h2>Informações de Contato</h2>
+                <p><strong>Email:</strong> contato@nexusweb.com</p>
+                <p><strong>Telefone:</strong> +55 11 99999-9999</p>
+                <p><strong>Endereço:</strong> Rua Exemplo, 123, São Paulo, SP</p>
+                <p><strong>Horário:</strong> Segunda a Sexta, 9h às 18h</p>
+                <h3>Mapa Interativo (Simulado como Google Maps)</h3>
+                <div class="map-container" style="height: 300px; background: #f0f0f0; display: flex; align-items: center; justify-content: center;">
+                    <p>Mapa: Localização da Nexus Web (Integre Google Maps API para real)</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.0!2d-46.6!3d-23.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDMwJzAwLjAiUyA0NsKwMzYnMDAuMCJX!5e0!3m2!1sen!2sbr!4v1234567890" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <h3>Redes Sociais</h3>
+                <a href="#" class="btn btn-primary">Facebook</a>
+                <a href="#" class="btn btn-info">Twitter</a>
+                <a href="#" class="btn btn-danger">YouTube</a>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="bg-dark text-white text-center py-3" style="background-color: #00BFFF !important;">
+        <p>&copy; 2026 Nexus Web. Todos os direitos reservados. | <a href="contato.html" style="color: #FFD700;">Contato</a> | Redes: <a href="#" style="color: #FFD700;">Facebook</a> | <a href="#" style="color: #FFD700;">Twitter</a></p>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            const nome = document.getElementById('nome').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const assunto = document.getElementById('assunto').value;
+            const mensagem = document.getElementById('mensagem').value.trim();
+            
+            if (!nome || !email || !assunto || !mensagem) {
+                e.preventDefault();
+                alert('Por favor, preencha todos os campos obrigatórios.');
+                return;
+            }
+            
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                e.preventDefault();
+                alert('Por favor, insira um email válido.');
+                return;
+            }
+            
+            alert('Obrigado! Sua mensagem foi enviada. Entraremos em contato em breve.');
+        });
+    </script>
+</body>
+</html>
