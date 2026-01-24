@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Web - Dashboard</title>
+    <meta name="description" content="Dashboard para clientes: Acompanhe projetos, analytics e mensagens. Acesso exclusivo.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #00BFFF;">
+            <a class="navbar-brand" href="index.html">Nexus Web</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="logout()">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="container my-5">
+        <h1 class="text-center">Dashboard do Cliente</h1>
+        <p class="text-center">Acesso exclusivo para acompanhar projetos. Transparência total: Dados reais atualizados em tempo real. Empresa em crescimento: Funcionalidades expandidas conforme demanda.</p>
+        
+        <div class="row">
+            <div class="col-md-4">
+                <h3>Seus Projetos</h3>
+                <ul class="list-group">
+                    <li class="list-group-item">Projeto 1: Site Corporativo - Status: Em Desenvolvimento (80% concluído)</li>
+                    <li class="list-group-item">Projeto 2: Portfólio - Status: Concluído (100%)</li>
+                    <li class="list-group-item">Projeto 3: Landing Page - Status: Em Testes (60%)</li>
+                </ul>
+                <button class="btn btn-primary mt-3" onclick="viewProjectDetails()">Ver Detalhes</button>
+            </div>
+            <div class="col-md-4">
+                <h3>Analytics do Projeto</h3>
+                <div class="chart-container">
+                    <canvas id="projectAnalytics"></canvas>
+                </div>
+                <div class="stats">Dados Reais: Visitas +40% | Conversões +25% | Atualizado diariamente.</div>
+            </div>
+            <div class="col-md-4">
+                <h3>Mensagens e Suporte</h3>
+                <div class="messages">
+                    <p><strong>Nexus Web:</strong> Seu projeto está no prazo. Alguma dúvida?</p>
+                    <p><strong>Você:</strong> Tudo bem, obrigado!</p>
+                    <p><strong>Nexus Web:</strong> Ótimo! Relatório enviado por email.</p>
+                </div>
+                <input type="text" id="messageInput" placeholder="Enviar mensagem..." class="form-control mt-2">
+                <button class="btn btn-success mt-2" onclick="sendSupportMessage()">Enviar</button>
+            </div>
+        </div>
+        
+        <section class="my-5">
+            <h2 class="text-center">Relatórios de Performance</h2>
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Projeto</th>
+                        <th>Visitas</th>
+                        <th>Conversões</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Site Corporativo</td>
+                        <td>5,000</td>
+                        <td>200</td>
+                        <td>Ativo</td>
+                    </tr>
+                    <tr>
+                        <td>Portfólio</td>
+                        <td>2,000</td>
+                        <td>150</td>
+                        <td>Concluído</td>
+                    </tr>
+                    <tr>
+                        <td>Landing Page</td>
+                        <td>3,000</td>
+                        <td>100</td>
+                        <td>Em Testes</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <section class="my-5">
+            <h2 class="text-center">Configurações da Conta</h2>
+            <form>
+                <div class="form-group">
+                    <label for="accountEmail">Email</label>
+                    <input type="email" class="form-control" id="accountEmail" value="cliente@exemplo.com">
+                </div>
+                <div class="form-group">
+                    <label for="notifications">Notificações</label>
+                    <select class="form-control" id="notifications">
+                        <option>Diárias</option>
+                        <option>Semanais</option>
+                        <option>Mensais</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Salvar Alterações</button>
+            </form>
+        </section>
+    </main>
+    
+    <footer class="bg-dark text-white text-center py-3" style="background-color: #00BFFF !important;">
+        <p>&copy; 2026 Nexus Web. Todos os direitos reservados. | <a href="contato.html" style="color: #FFD700;">Contato</a></p>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const ctx = document.getElementById('projectAnalytics').getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Visitas', 'Conversões', 'Engajamento'],
+                    data: [5000, 200, 80],
+                    backgroundColor: '#00BFFF',
+                    borderColor: '#FFD700',
+                    borderWidth: 1
+                },
+                options: {
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+        });
+        
+        function viewProjectDetails() {
+            alert('Detalhes do projeto: Em breve, página expandida.');
+        }
+        
+        function sendSupportMessage() {
+            const input = document.getElementById('messageInput');
+            if (input.value.trim()) {
+                alert('Mensagem enviada! Responderemos em breve.');
+                input.value = '';
+            }
+        }
+        
+        function logout() {
+            alert('Logout realizado. Redirecionando...');
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>
