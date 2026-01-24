@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Web - Processo</title>
+    <meta name="description" content="Nosso processo transparente: consulta, planejamento, desenvolvimento e entrega com garantias.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #00BFFF;">
+            <a class="navbar-brand" href="index.html">Nexus Web</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfólio</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="processo.html">Processo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="container my-5">
+        <h1 class="text-center">Nosso Processo Transparente</h1>
+        <p class="text-center">Método honesto da Nexus Web: Empresa em crescimento, sem segredos. Dados reais de tempo e satisfação. Timeline visual para acompanhar cada etapa.</p>
+        <div class="credibility-section">
+            <h3>Eficiência Real</h3>
+            <div class="stats">Dados Reais: 95% entrega no prazo | Média de 4 semanas por projeto | Satisfação baseada em 150 feedbacks. Garantia de reembolso parcial se não satisfeito.</div>
+        </div>
+        <section class="timeline-section">
+            <h2 class="text-center">Timeline Interativa do Processo</h2>
+            <div class="timeline">
+                <div class="timeline-item" onclick="showStep(1)">
+                    <h4>1. Consulta Inicial</h4>
+                    <p>Reunião gratuita para entender necessidades. Duração: 1 semana. Transparente: Sem compromissos iniciais.</p>
+                    <div id="step1-details" style="display: none;">Inclui análise de mercado e briefing detalhado. Dados: 100% dos projetos começam aqui.</div>
+                </div>
+                <div class="timeline-item" onclick="showStep(2)">
+                    <h4>2. Planejamento Estratégico</h4>
+                    <p>Wireframes, cronograma e orçamento. Duração: 1-2 semanas. Honesto: Ajustes sem custo extra.</p>
+                    <div id="step2-details" style="display: none;">Usamos ferramentas como Figma. Garantia: Aprovação em 3 versões.</div>
+                </div>
+                <div class="timeline-item" onclick="showStep(3)">
+                    <h4>3. Desenvolvimento</h4>
+                    <p>Codificação e testes. Duração: 2-3 semanas. Transparente: Atualizações diárias via dashboard.</p>
+                    <div id="step3-details" style="display: none;">Tecnologias: React, Node.js. Dados: 98% sem bugs pós-lançamento.</div>
+                </div>
+                <div class="timeline-item" onclick="showStep(4)">
+                    <h4>4. Testes e Lançamento</h4>
+                    <p>QA e deploy. Duração: 1 semana. Empresa em crescimento: Suporte por 6 meses incluído.</p>
+                    <div id="step4-details" style="display: none;">Inclui testes cross-browser. Garantia: Uptime 99.9%.</div>
+                </div>
+                <div class="timeline-item" onclick="showStep(5)">
+                    <h4>5. Pós-Lançamento</h4>
+                    <p>Manutenção e analytics. Contínuo. Honesto: Relatórios mensais de performance.</p>
+                    <div id="step5-details" style="display: none;">Dados reais: Aumento médio de 25% em métricas pós-lançamento.</div>
+                </div>
+            </div>
+        </section>
+        <section class="my-5">
+            <h2 class="text-center">Garantias da Nexus Web</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Garantia de Satisfação</h5>
+                            <p>Se não gostar, reembolso parcial. Dados: 99% aprovação.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Garantia de Prazo</h5>
+                            <p>Entrega no prazo ou desconto. Transparente: Sem atrasos em 95% dos casos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Garantia de Qualidade</h5>
+                            <p>Código limpo e otimizado. Empresa em crescimento: Certificações incluídas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="chat-section my-5">
+            <h2 class="text-center">Chat ao Vivo Simulado (Como Facebook Messenger)</h2>
+            <div class="chat-box" id="chatBox">
+                <div class="chat-messages" id="chatMessages">
+                    <p><strong>Nexus Web:</strong> Olá! Como podemos ajudar com seu projeto?</p>
+                </div>
+                <input type="text" id="chatInput" placeholder="Digite sua mensagem..." class="form-control">
+                <button class="btn btn-success mt-2" onclick="sendMessage()">Enviar</button>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="bg-dark text-white text-center py-3" style="background-color: #00BFFF !important;">
+        <p>&copy; 2026 Nexus Web. Todos os direitos reservados. | <a href="contato.html" style="color: #FFD700;">Contato</a></p>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        function showStep(step) {
+            const details = document.getElementById(`step${step}-details`);
+            details.style.display = details.style.display === 'none' ? 'block' : 'none';
+        }
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const messages = document.getElementById('chatMessages');
+            if (input.value.trim()) {
+                messages.innerHTML += `<p><strong>Você:</strong> ${input.value}</p>`;
+                messages.innerHTML += `<p><strong>Nexus Web:</strong> Obrigado! Entraremos em contato em breve.</p>`;
+                input.value = '';
+            }
+        }
+    </script>
+</body>
+</html>
