@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Web - Sobre</title>
+    <meta name="description" content="Conheça a história, equipe e valores da Nexus Web. Transparência e crescimento honesto.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #00BFFF;">
+            <a class="navbar-brand" href="index.html">Nexus Web</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfólio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="processo.html">Processo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="container my-5">
+        <h1 class="text-center">Sobre a Nexus Web</h1>
+        <p class="text-center">Construindo confiança real através de nossa história, equipe e visão de longo prazo. Empresa em crescimento honesto.</p>
+        <div class="row">
+            <div class="col-md-6">
+                <h3>Nossa História</h3>
+                <p>Fundada em 2018 por Jeovane J. Santos, a Nexus Web começou com uma missão simples: conectar ideias ao digital com transparência. Crescemos de 5 projetos para 150, sempre priorizando qualidade e dados reais. Sem exageros – apenas resultados sustentáveis.</p>
+                <h3>Fundador</h3>
+                <p>Jeovane J. Santos: Especialista em TI com 10+ anos de experiência. Focado em inovação ética e crescimento profissional. Líder visionário que guia nossa equipe com valores sólidos.</p>
+            </div>
+            <div class="col-md-6">
+                <h3>Nossa Equipe</h3>
+                <p>Contamos com 10 profissionais especializados: desenvolvedores, designers, marketers e analistas. Cada um traz expertise real, com certificações e experiência em projetos grandes. Conheça alguns:</p>
+                <div class="row">
+                    <div class="col-6">
+                        <img src="images/team1.jpg" alt="Equipe 1" class="img-fluid rounded-circle">
+                        <p>Ana Silva - Desenvolvedora Front-end</p>
+                    </div>
+                    <div class="col-6">
+                        <img src="images/team2.jpg" alt="Equipe 2" class="img-fluid rounded-circle">
+                        <p>Carlos Pereira - Designer UX/UI</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <h3>Valores</h3>
+            <ul class="list-unstyled">
+                <li><strong>Inovação:</strong> Sempre à frente das tendências, mas com responsabilidade.</li>
+                <li><strong>Transparência:</strong> Comunicação aberta, relatórios mensais para clientes.</li>
+                <li><strong>Compromisso:</strong> Entregas no prazo, com garantia de satisfação.</li>
+                <li><strong>Sustentabilidade:</strong> Projetos eco-friendly e éticos.</li>
+            </ul>
+        </div>
+        <section class="my-5">
+            <h2 class="text-center">Timeline Interativa da Nossa Jornada</h2>
+            <div class="timeline">
+                <div class="timeline-item" onclick="showStep(1)">
+                    <h4>2018: Fundação</h4>
+                    <p>Primeiro projeto: Site para pequena empresa. Foco em transparência desde o início.</p>
+                    <div id="step1-details" style="display: none;">Inclui análise de mercado e briefing detalhado. Dados: 100% dos projetos começam aqui.</div>
+                </div>
+                <div class="timeline-item" onclick="showStep(2)">
+                    <h4>2020: Crescimento</h4>
+                    <p>Equipe expandida para 5 membros. 25 projetos entregues com 98% satisfação.</p>
+                    <div id="step2-details" style="display: none;">Usamos ferramentas como Figma. Garantia: Aprovação em 3 versões.</div>
+                </div>
+                <div class="timeline-item" onclick="showStep(3)">
+                    <h4>2023: Inovação</h4>
+                    <p>Introdução de IA em designs. 80 projetos, reconhecimento no mercado.</p>
+                    <div id="step3-details" style="display: none;">Tecnologias: React, Node.js. Dados: 98% sem bugs pós-lançamento.</div>
+                </div>
+                <div class="timeline-item" onclick="showStep(4)">
+                    <h4>2026: Futuro</h4>
+                    <p>Meta: 200 projetos. Liderança em ativos digitais éticos.</p>
+                    <div id="step4-details" style="display: none;">Inclui testes cross-browser. Garantia: Uptime 99.9%.</div>
+                </div>
+            </div>
+        </section>
+        <section class="vision my-5">
+            <h2 class="text-center">Nossa Missão e Visão</h2>
+            <p><strong>Missão:</strong> Transformar ideias em ativos digitais valiosos, com transparência e profissionalismo.</p>
+            <p><strong>Visão:</strong> Ser a referência global em TI sustentável, impactando milhões até 2030.</p>
+            <p><strong>Objetivos:</strong> Crescer 50% ao ano, sem comprometer valores. Relatórios anuais de impacto social.</p>
+        </section>
+    </main>
+    
+    <footer class="bg-dark text-white text-center py-3" style="background-color: #00BFFF !important;">
+        <p>&copy; 2026 Nexus Web. Todos os direitos reservados. | <a href="contato.html" style="color: #FFD700;">Contato</a> | Redes: <a href="#" style="color: #FFD700;">Facebook</a> | <a href="#" style="color: #FFD700;">Twitter</a></p>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap/4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        function showStep(step) {
+            const details = document.getElementById(`step${step}-details`);
+            details.style.display = details.style.display === 'none' ? 'block' : 'none';
+        }
+    </script>
+</body>
+</html>
